@@ -33,7 +33,8 @@ export function CheckoutPage({ cart, loadCart }) {
         <div className="header-content">
           <div className="checkout-header-left-section">
             <a href="/">
-              <img className="logo" src="images/logo.png" />
+              <img className="logo" src="images/mobile-logo.png" />
+
               <img className="mobile-logo" src="images/mobile-logo.png" />
             </a>
           </div>
@@ -61,7 +62,7 @@ export function CheckoutPage({ cart, loadCart }) {
             deliveryOptions={deliveryOptions}
             loadCart={loadCart}
           />
-          <PaymentSummary paymentSummary={paymentSummary} />
+          <PaymentSummary paymentSummary={paymentSummary} loadCart={loadCart} />
         </div>
       </div>
     </>
