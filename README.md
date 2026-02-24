@@ -6,4 +6,3 @@ Includes product listing, cart management, and a RESTful API connected to a SQL 
 
 The application can be run locally or accessed online at **eytankhoutorsky.com**.
 
-Built with the help of a YouTube guide by SuperSimpleDev.
